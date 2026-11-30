@@ -59,3 +59,7 @@ The brief-like documents, `05-super-speed/helen-brief-v4.md` and `05-super-speed
 ## 2026-11-23 — nothing to review this week
 
 The brief-like documents, `05-super-speed/helen-brief-v4.md` and `05-super-speed/on-leave-prd.md`, have not changed since 2026-10-27 (5f398e7), before the last reviewed run on 2026-11-02, so they were not re-reviewed. The only commit since the last logged run (2026-11-16, dd96298) touched this log alone, and no other brief, PRD or one-pager has been added or changed (the `06-sidekicks/briefs/*.txt` and `director-request.txt` files date from 2026-10-08 or earlier).
+
+## 2026-11-30 — nothing to review this week
+
+The brief-like documents, `05-super-speed/helen-brief-v4.md` and `05-super-speed/on-leave-prd.md`, have not changed since 2026-10-27 (5f398e7), before the last reviewed run on 2026-11-02, so they were not re-reviewed. The only commit since the last logged run (2026-11-23, cff44d6) touched this log alone, and no other brief, PRD or one-pager has been added or changed.
